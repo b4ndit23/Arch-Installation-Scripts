@@ -104,7 +104,7 @@ sudo systemctl enable --now paccache.timer || error_exit "Failed to enable pacca
 install_packages zsh alacritty wofi plocate less tree exa bat apparmor exfatprogs lsof fwupd tinyxxd iw fzf btop cliphist waybar
 
 # File Management
-install_packages yazi thunar udisks2 gvfs thunar-volman
+install_packages yazi thunar udisks2 gvfs gvfs-mtp thunar-volman
 sudo usermod -aG storage ${SUDO_USER:-$USER}
 sudo systemctl enable --now udisks2
 
